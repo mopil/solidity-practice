@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(forge --version)",
+      "Bash(cast --version)",
+      "Bash(anvil --version)",
+      "PowerShell(forge *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(forge init *)",
+      "PowerShell(forge test *)",
+      "PowerShell(anvil *)",
+      "PowerShell(forge script *)",
+      "PowerShell(forge build *)"
+    ]
+  }
+}
